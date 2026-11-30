@@ -8,7 +8,7 @@ Release notes are organized by version in the `releases/` directory.
 
 ## Newest Releases
 
-- **WitFoo Analytics**: [v1.2.0](releases/1.2.0.md)
+- **WitFoo Analytics**: [v1.2.1](releases/1.2.1.md)
 - **WitFoo Conductor**: [v1.10.0](releases/conductor-1.10.0.md)
 - **WitFoo Console**: [v1.10.0](releases/console-1.10.0.md)
 - **WitFoo Agent (WFA)**: [v2.5.8](releases/wfa-2.5.8.md)
